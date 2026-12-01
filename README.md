@@ -33,9 +33,20 @@ So for example, if your domain is called 'WORLD', your username is 'j.smith', yo
 ## <a name="tuning"></a>Tuning
 The service makes use of a cache so that expensive HTTP requests are kept to a minimum.
  - By default, the size of this cache is 500, but this can be overridden via the (optional) TYMLY_USER_CACHE_SIZE environment variable.
- - By default, entries in the cache have a lifetime of 30 minutes, but this can be overridden via the (again optional) TYMLY_USER_CACHE_MAX_AGE_IN_MS environment variable.
+ - By default, entries in the cache have a lifetime of 30 minutes, but this can be overridden via the (again optional) TYMLY_USER_CACHE_MAX_AGE_IN_MS environment variable. (Before this change the lifetime was ignored by the cache library, so entries never expired.)
  - By default, when invoking external web API calls, a timeout is set to 3 seconds, but this can be overridden via the (optional, yet again) WEB_API_TIMEOUT_IN_MS environment variable.
 
+
+## <a name="attributes"></a>Profile attributes for membership rules
+The userInfo service implements `attributesFromUserId(userId)`, which the RBAC plugin's membership rules use to give users roles automatically from their profile.
+
+Nothing is exposed unless configured. List the Auth0 profile fields to expose in the `TYMLY_AUTH0_USER_ATTRIBUTES` environment variable (or `config.auth0.userAttributes`), comma separated. Dotted names reach into nested objects:
+
+```
+TYMLY_AUTH0_USER_ATTRIBUTES=job_title,groups,user_metadata.department
+```
+
+Attribute values are cached alongside the user's email and roles (see Tuning).
 
 ## <a name="test"></a>Testing
 
