@@ -1,3 +1,19 @@
+## [1.59.0](https://github.com/wmfs/tymly-auth-auth0-plugin/compare/v1.58.0...v1.59.0) (2026-12-10)
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency @wmfs/tymly to v1.328.1 ([#912](https://github.com/wmfs/tymly-auth-auth0-plugin/issues/912)) ([db1b9ea](https://github.com/wmfs/tymly-auth-auth0-plugin/commit/db1b9eadac5760ecd40a5ec1278f409fe00d9503))
+* **deps-dev:** update dependency @wmfs/tymly to v1.333.0 ([#913](https://github.com/wmfs/tymly-auth-auth0-plugin/issues/913)) ([e9b5801](https://github.com/wmfs/tymly-auth-auth0-plugin/commit/e9b5801e10e8a6b37acaff1a3fa138ea1c3f690b))
+* **deps-dev:** update dependency @wmfs/tymly to v1.334.0 ([#917](https://github.com/wmfs/tymly-auth-auth0-plugin/issues/917)) ([1ad1ac9](https://github.com/wmfs/tymly-auth-auth0-plugin/commit/1ad1ac9372eb53bf9c7f858623d78b48200a5e2a))
+* **deps-dev:** update dependency cz-conventional-changelog to v6 ([#919](https://github.com/wmfs/tymly-auth-auth0-plugin/issues/919)) ([2e64d4a](https://github.com/wmfs/tymly-auth-auth0-plugin/commit/2e64d4a4289bee3e909d09e218eef059b6ca3a7a))
+* **deps-dev:** update dependency semantic-release to v26 ([#920](https://github.com/wmfs/tymly-auth-auth0-plugin/issues/920)) ([23aa87a](https://github.com/wmfs/tymly-auth-auth0-plugin/commit/23aa87ac96a5c72580a5abdfe191809657ffd662))
+* **deps:** update dependency axios to v1.22.0 ([#918](https://github.com/wmfs/tymly-auth-auth0-plugin/issues/918)) ([45b4ce5](https://github.com/wmfs/tymly-auth-auth0-plugin/commit/45b4ce596206e0c117eb2000cd73386256125e74))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([a586e8c](https://github.com/wmfs/tymly-auth-auth0-plugin/commit/a586e8c5ff1df2f625b1e320890ed21bbcb56410))
+* use wmfs/tymly-ci@1 [sc-34622] ([#915](https://github.com/wmfs/tymly-auth-auth0-plugin/issues/915)) ([a830c4f](https://github.com/wmfs/tymly-auth-auth0-plugin/commit/a830c4f3ed4fda8a9f3d5a9fea1806c21cf93a00))
+
 ## [1.58.0](https://github.com/wmfs/tymly-auth-auth0-plugin/compare/v1.57.0...v1.58.0) (2026-11-16)
 
 ### Build system dependencies :hammer:
