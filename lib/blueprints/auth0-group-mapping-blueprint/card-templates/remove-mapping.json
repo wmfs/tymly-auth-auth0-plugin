@@ -1,15 +1,11 @@
 {
   "templateMeta": {
     "name": "add-mapping",
-    "title": "Add Auth0 Mapping",
+    "title": "{{data.auth0}} ({{data.roleId}})",
     "category": "system"
   },
   "type": "AdaptiveCard",
   "body": [
-    {
-      "type": "Jumbotron",
-      "title": "{{data.auth0}} ({{data.roleId}})"
-    },
     {
       "type": "TextBlock",
       "spacing": "large",

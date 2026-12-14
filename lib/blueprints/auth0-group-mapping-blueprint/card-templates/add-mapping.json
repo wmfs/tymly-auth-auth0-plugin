@@ -1,15 +1,11 @@
 {
   "templateMeta": {
     "name": "add-mapping",
-    "title": "Add Auth0 Mapping",
+    "title": "Add an Auth0 Group to RBAC role mapping",
     "category": "system"
   },
   "type": "AdaptiveCard",
   "body": [
-    {
-      "type": "Jumbotron",
-      "title": "Add an Auth0 Group to RBAC role mapping"
-    },
     {
       "type": "Input.Text",
       "title": "Auth0 Group",
