@@ -1,15 +1,11 @@
 {
   "templateMeta": {
     "name": "list-mappings",
-    "title": "List Auth0 Mappings",
+    "title": "Lists the Auth0 groups to RBAC roles mappings",
     "category": "system"
   },
   "type": "AdaptiveCard",
   "body": [
-    {
-      "type": "Jumbotron",
-      "title": "Lists the Auth0 groups to RBAC roles mappings"
-    },
     {
       "id": "groupMappingTable",
       "type": "Table",
