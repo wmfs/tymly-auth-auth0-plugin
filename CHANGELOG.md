@@ -1,3 +1,13 @@
+## [1.60.0](https://github.com/wmfs/tymly-auth-auth0-plugin/compare/v1.59.0...v1.60.0) (2026-12-15)
+
+### New Feature(s) :rocket:
+
+* [sc-35335] Card titles and headings move to templateMeta for the page header ([#922](https://github.com/wmfs/tymly-auth-auth0-plugin/issues/922)) ([bf60dbd](https://github.com/wmfs/tymly-auth-auth0-plugin/commit/bf60dbdcd1f03d5ccf73bf84abb4c3683d36bad0))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update devdependencies (non-major) ([#921](https://github.com/wmfs/tymly-auth-auth0-plugin/issues/921)) ([1d43fb1](https://github.com/wmfs/tymly-auth-auth0-plugin/commit/1d43fb1cfcc3bc9efa778741059e52892a022812))
+
 ## [1.59.0](https://github.com/wmfs/tymly-auth-auth0-plugin/compare/v1.58.0...v1.59.0) (2026-12-10)
 
 ### Build system dependencies :hammer:
