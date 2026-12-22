@@ -1,3 +1,15 @@
+## [1.61.0](https://github.com/wmfs/tymly-auth-auth0-plugin/compare/v1.60.0...v1.61.0) (2026-12-22)
+
+### New Feature(s) :rocket:
+
+* [sc-35263] Rename Action.ApiLookup to Action.Execute; gallery examples of each use ([#926](https://github.com/wmfs/tymly-auth-auth0-plugin/issues/926)) ([3e03218](https://github.com/wmfs/tymly-auth-auth0-plugin/commit/3e03218f73764fcac7c340869b12577c7d9b0b19))
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update [@wmfs](https://github.com/wmfs) packages ([#923](https://github.com/wmfs/tymly-auth-auth0-plugin/issues/923)) ([8a2d9c0](https://github.com/wmfs/tymly-auth-auth0-plugin/commit/8a2d9c0275dc47c9078a88903b3a381839679d0d))
+* **deps-dev:** update dependency @wmfs/tymly to v1.337.0 ([#924](https://github.com/wmfs/tymly-auth-auth0-plugin/issues/924)) ([59cf5f8](https://github.com/wmfs/tymly-auth-auth0-plugin/commit/59cf5f819f7f15b0fc0cc6577de1975c842df8d8))
+* **deps-dev:** update dependency @wmfs/tymly-cardscript-plugin to v1.60.0 ([#925](https://github.com/wmfs/tymly-auth-auth0-plugin/issues/925)) ([3e8780a](https://github.com/wmfs/tymly-auth-auth0-plugin/commit/3e8780a0a39930ce75732ea31f63bc27aaf548ed))
+
 ## [1.60.0](https://github.com/wmfs/tymly-auth-auth0-plugin/compare/v1.59.0...v1.60.0) (2026-12-15)
 
 ### New Feature(s) :rocket:
