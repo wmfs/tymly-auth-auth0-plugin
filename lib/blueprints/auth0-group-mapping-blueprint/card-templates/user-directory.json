@@ -34,7 +34,7 @@
               "text": "{{ data.totalHits || 0 }} result{{ data.totalHits === 1 ? '' : 's' }}"
             },
             {
-              "type": "Action.ApiLookup",
+              "type": "Action.Execute",
               "title": "Search",
               "stateMachineName": "auth0_searchUsers_1_0",
               "input": {
